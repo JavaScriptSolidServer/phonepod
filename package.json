@@ -1,0 +1,35 @@
+{
+  "name": "phonepod",
+  "version": "0.0.1",
+  "description": "Solid pod on your phone - one command install for Android/Termux",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "phonepod": "./bin/phonepod.js"
+  },
+  "scripts": {
+    "test": "echo \"No tests yet\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JavaScriptSolidServer/phonepod.git"
+  },
+  "keywords": [
+    "solid",
+    "pod",
+    "phone",
+    "android",
+    "termux",
+    "nostr",
+    "decentralized"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/JavaScriptSolidServer/phonepod/issues"
+  },
+  "homepage": "https://github.com/JavaScriptSolidServer/phonepod#readme",
+  "dependencies": {
+    "javascript-solid-server": "^0.0.60"
+  }
+}
